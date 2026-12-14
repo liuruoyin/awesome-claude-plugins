@@ -234,3 +234,12 @@ Please ensure your plugin:
 ## License
 
 MIT - See individual plugins for their specific licenses.
+
+
+## 🔐 API Note
+You are responsible for your API keys and quota.
+Do not commit secrets to code.
+## 🤝 Contributing
+Add examples for new API endpoints.
+## 📄 License
+MIT
